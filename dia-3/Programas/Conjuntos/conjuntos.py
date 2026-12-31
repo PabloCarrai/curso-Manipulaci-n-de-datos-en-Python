@@ -1,0 +1,1 @@
+conjunto = set([1, 2, 3])
